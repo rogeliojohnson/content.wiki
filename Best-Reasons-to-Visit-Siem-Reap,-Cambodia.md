@@ -12,7 +12,7 @@ Those looking for a truly idyllic Siem Reap coworking retreat setting need look 
 
 **3. Food**
 
-Khmer food is unassuming and comforting. Rice is a staple, served at pretty every feast. It may come alone, stews and freshwater fish, fried into a cake or with curries, The most popular Khmer dish is fish amok, which is white fish steamed in a banana leaf and top up with coconut cream. Meat and pork are normally served with rice or noodles, commonly with herbs and some curry. Cambodia is also home to the well known Kampot Pepper, which comes from the south of the nation and ends up in dishes like stir fried crab. 
+Khmer food is unassuming and comforting. Rice is a staple, served at pretty every feast. It may come alone, stews and freshwater fish, fried into a cake or with curries, The most popular Khmer dish is fish amok, which is white fish steamed in a banana leaf and top up with coconut cream. Meat and pork are normally served with rice or noodles, commonly with herbs and some curry. Cambodia is also home to the well known Kampot Pepper, which comes from the south of the nation and ends up in dishes like [stir fried crab](http://www.foodnetwork.com/recipes/tyler-florence/stir-fried-dungeness-crab-with-sweet-chili-sauce-and-bok-choy-recipe-1941098). 
 
 **4. National Parks**
 
