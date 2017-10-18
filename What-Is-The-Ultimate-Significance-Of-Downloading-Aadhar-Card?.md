@@ -19,5 +19,5 @@ If you accidentally misplaced or [lost your aadhar card](http://www.india.com/bu
 •	If you have the Adhaar number or your acknowledgement slip
 •	If you do not have or even cannot remember your Adhaar Card or confirmation slip
 
-It is a huge problem for all of you who have lost their aadhar card. So, before you go and [download aadhar card](http://uidaiaadhaarcard.com/e-aadhaar-card-download-duplications-card/), you have to make sure that you know the utmost process of aadhar card.
+It is a huge problem for all of you who have lost their aadhar card. So, before you go and download aadhar card, you have to make sure that you know the utmost process of aadhar card.
 Once the candidate has all of the data and information that is submitted in the true form, then they are snapped, retina scanned as well as fingerprints are acquired. This specific information is then used for acknowledgement of the applicant. The information, therefore, submitted to the database and then an exclusive number for the candidate is produced. This number is engraved over the photo identity document that serves as Aadhaar, or you can say UID card.
